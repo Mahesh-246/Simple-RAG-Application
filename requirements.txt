@@ -1,0 +1,13 @@
+
+streamlit
+requests
+beautifulsoup4
+langchain-community
+langchain-core
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+pypdf
+groq
+python-dotenv
+
